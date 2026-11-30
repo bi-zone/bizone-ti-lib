@@ -93,6 +93,7 @@ class GroupAttack(models.BaseGroup):
     mitre_phases: list[str] = dataclasses.field(default_factory=lambda: [])
     threat_level: str = ""
     category: list[str] = dataclasses.field(default_factory=lambda: [])
+    ttps: list[models.TTPSData] = dataclasses.field(default_factory=lambda: [])
 
 
 Group_Entity_2_TIObject = {
